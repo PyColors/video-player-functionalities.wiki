@@ -1,4 +1,4 @@
-Some functionalities to watch the videos.
+Some functionalities to watch videos with TypeScript and ES6.
 
 1. Show videos gallery.
 
