@@ -1,4 +1,4 @@
-Some functionalities to watch videos with TypeScript and ES6.
+Some functionalities to watch videos with Angulars + SASS
 
 1. Show videos gallery.
 
@@ -7,4 +7,6 @@ Some functionalities to watch videos with TypeScript and ES6.
 3. Once user scroll down, the video goes to the bottom right screen.
 
 4. Video control appears full width on the bottom screen by sticker.
+
+LEM*
 
